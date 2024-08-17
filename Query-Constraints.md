@@ -10,12 +10,12 @@ interface Constraint {
   endBefore?: any;
   limitToFirst?: number; // Integer >0
   limitToLast?: number; // Integer >0
-  orderBy?: { fieldPath: string; direction?: "asc" | "desc" };
+  orderBy?: Array<{ fieldPath: string; direction?: "asc" | "desc" }>;
   offset?: number; // Integer >0
   select?: string | Array<string>;
   startAfter?: any;
   startAt?: any;
-  where?: { fieldPath: string; filter: '<'|'<='|'=='|'!='|'>='|'>'|'array-contains'|'in'|'not-in'|'array-contains-any'; value: any };
+  where?: Array<{ fieldPath: string; filter: '<'|'<='|'=='|'!='|'>='|'>'|'array-contains'|'in'|'not-in'|'array-contains-any'; value: any }>;
 }
 ```
 
