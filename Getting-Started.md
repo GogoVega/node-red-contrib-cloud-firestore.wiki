@@ -22,11 +22,11 @@ You can install this module in the following ways:
 Open your browser and enter `localhost:1880`.
 Click on the menu then select `Manage palette`.
 
-![manage-palette](../../blob/master/assets/wiki/images/manage-palette.png)
+![manage-palette](https://github.com/GogoVega/node-red-contrib-cloud-firestore/blob/master/assets/wiki/images/manage-palette.png)
 
 Click on the `Install` tab then hit `@gogovega/node-red-contrib-cloud-firestore` and finally click on `Install`.
 
-![install-from-palette](/assets/wiki/images/install-from-palette.png)
+![install-from-palette](https://github.com/GogoVega/node-red-contrib-cloud-firestore/blob/master/assets/wiki/images/install-from-palette.png)
 
 > [!WARNING]
 > After installation, a restart of Node-RED is required in order to load the Config Node. This is a current limitation of Node-RED.
