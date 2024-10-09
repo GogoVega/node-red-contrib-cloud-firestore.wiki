@@ -1,0 +1,1 @@
+While I migrate the Config Node Wiki from the RTDB, you can read the existing one available [here](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/Authentication).
